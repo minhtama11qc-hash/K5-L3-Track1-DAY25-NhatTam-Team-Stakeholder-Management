@@ -9,7 +9,7 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Phân công |
 | ---: | --- | --- | --- | --- |
-| 1 | [điền họ tên Tâm] | [điền] | Trưởng nhóm | Bài 1 (Stakeholder), Bài 2 (Pitch + RACI); điền TEAM.md, commit và push |
+| 1 | Phạm Minh Tâm | 2A202604097 | Trưởng nhóm | Bài 1 (Stakeholder), Bài 2 (Pitch + RACI); điền TEAM.md, commit và push |
 | 2 | Chu Văn Nhật | 2A202603848 | Thành viên | Bài 3 (AI team), Bài 4 (Team Health); rà chéo Bài 1–2 theo RUBRIC |
 
 ## Sử dụng AI
@@ -21,11 +21,14 @@
 
 ## INDIVIDUAL · Đóng góp cá nhân
 
-### [HoVaTenKhongDau-MSSV của Tâm]
+### PhamMinhTam-2A202604097
 
 - Công việc đã làm và phần bài phụ trách: Bài 1 (ma trận stakeholder, chiến lược cho 4 người ưu tiên), Bài 2 (pitch cho Ban giám đốc, phản biện, RACI 6 dòng); viết pitch cá nhân 3 câu cho Trưởng khoa Khám bệnh; chấm điểm Team Health cá nhân; tổng hợp TEAM.md, commit và push repo.
 - Bằng chứng đóng góp: `report/team/01-stakeholder.md`, `report/team/01-stakeholder.png`, `report/team/02-pitch-raci.md`, `report/team/02-pitch-raci.png`, `report/working/02-pitch-ca-nhan.md`, `report/working/04-diem-ca-nhan.md`, `TEAM.md`
-- Điều đã học hoặc cách áp dụng vào dự án: Cần tách rõ người quyết định dùng thật hằng ngày (lễ tân, bác sĩ) với người phê duyệt (Ban giám đốc), và trong RACI luôn gắn trách nhiệm cuối (A) cho đúng 1 người thay vì AI hay cả nhóm.
+- Điều đã học hoặc cách áp dụng vào dự án:
+  - Người có chức vụ cao nhất chưa chắc là người quyết định agent có được dùng thật hay không. Với dự án đặt lịch khám, lễ tân và bác sĩ dùng agent hằng ngày và chịu trách nhiệm khi xếp sai, nên nhóm phải mời họ chấm bộ test và xác nhận lịch ngay từ đầu, thay vì chỉ báo cáo lên Ban giám đốc.
+  - Pitch theo thứ tự kết luận → lý do → bằng chứng → việc cần quyết định giúp Ban giám đốc nắm được đề xuất ngay trong vài câu đầu. Khi trả lời phản biện "ai chịu trách nhiệm nếu AI sai", cách thuyết phục nhất là thu hẹp phạm vi (agent chỉ gợi ý, người xác nhận cuối) và đặt ngưỡng tạm dừng rõ ràng (dưới 90%).
+  - RACI giúp tách việc của team với quyết định thuộc thẩm quyền của bệnh viện: mỗi việc chỉ có một A là người, AI không bao giờ là A. Nhóm sẽ dùng bảng này để biết cần xin quyết định kết nối HIS và dùng chính thức từ ai trước khi mở rộng sang cơ sở khác.
 
 ### ChuVanNhat-2A202603848
 
